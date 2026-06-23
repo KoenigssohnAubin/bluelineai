@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Blue Line IA",
+    "slug": "blue-line-ia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A2A5E"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.blueline.ia",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Blue Line a besoin de votre localisation pour calculer les itinéraires d'urgence.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Blue Line a besoin de votre localisation pour le suivi GPS en temps réel."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A2A5E"
+      },
+      "package": "com.blueline.ia",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Blue Line a besoin de votre localisation pour le suivi GPS."
+        }
+      ]
+    ]
+  }
+}

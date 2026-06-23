@@ -1,0 +1,7 @@
+import { useLanguageStore } from '../store';
+import { translations } from './translations';
+
+export function useT() {
+  const { language } = useLanguageStore();
+  return translations[language] || translations.en;
+}
